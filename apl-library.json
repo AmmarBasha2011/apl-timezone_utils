@@ -1,0 +1,20 @@
+{
+  "name": "timezone_utils",
+  "package": "django-timezone-utils",
+  "version": "1.0.0",
+  "title": "مكتبة timezone_utils للغة APL",
+  "description": "مكتبة timezone_utils للغة APL. كلمات عربية للغة APL تلف حزمة timezone_utils.",
+  "entry": "timezone_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-timezone-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "timezone_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-timezone_utils"
+}
