@@ -1,3 +1,5 @@
+Last updated: 2026-12-16
+
 # مكتبة timezone_utils للغة APL
 
 مكتبة timezone_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `timezone_utils`.
